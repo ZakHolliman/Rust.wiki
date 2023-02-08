@@ -1,1 +1,1 @@
-![](https://github.com/ZakHolliman/Rust/blob/685994af1816b3edb17c3f6d9837d79613c670ff/Rust.pdf)
+[Rust.pdf](https://github.com/ZakHolliman/Rust/files/10688367/Rust.pdf)
